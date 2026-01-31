@@ -3,19 +3,19 @@
     xmlns:core="sap.ui.core"
     xmlns:form="sap.ui.layout.form"
     xmlns="sap.m">
-    <Page id="page" title="Survey form">
+    <Page id="page" title="Survey form" navButtonPress="onClick" showNavButton="true">
         <content>
             <Panel id="_IDGenPanel" expandable="true" headerText="Personal Details">
-                <form:SimpleForm id="_IDGenSimpleForm" backgroundDesign="Solid" editable="true">
-                    <Label id="_idLabelCountry" text="First Name"/>
+                <form:SimpleForm id="_IDGenSimpleForm" backgroundDesign="Solid" editable="true" layout="ResponsiveGridLayout" columnsL="2">
+                    <Label id="_idLabelCountry" text="{i18n>firstName}"/>
                     <Input id="_idinputcountry" required="true"/>
-                    <Label id="_idLabelEmployeeId" text="Last Nmae" required="true"/>
+                    <Label id="_idLabelEmployeeId" text="{i18n>lastName}" required="true"/>
                     <Input id="_IDGenEmployeeId" />
-                    <Label id="_idLabelEmployeeRole" text="Aadhaar Number"/>
+                    <Label id="_idLabelEmployeeRole" text="{i18n>aadhaarNumber}"/>
                     <Input id="_IDGenEmployeeRole" maxLength="12" />
-                    <Label id="_idLabelEmployeeSalary" text="Mobile Number"/>
+                    <Label id="_idLabelEmployeeSalary" text="{i18n>mobileNumber}"/>
                     <Input id="_IDGenEmployeeSalary" />
-                    <Label id="_idLabelstate" text="Gender"/>
+                    <Label id="_idLabelstate" text="{i18n>Gender}"/>
                     <ComboBox id="_IDGenComboBoxState">
                         <items>
                             <core:Item id="_IDGenItemstate1" key="M" text="Male"/>
@@ -52,55 +52,55 @@
             </Panel>
 
             <Panel id="_IDGenPanel2" expandable="true" headerText="Other details">
-            <IconTabBar id="_IDGenIconTabBar">
-                <items>
-                    <IconTabFilter id="_IDGenIconTabFilter" icon="sap-icon://e-care" text="Health Details">
-                        <content>
-                            <form:SimpleForm id="_IDGenSimpleForm12" backgroundDesign="Solid" editable="true">
-                                <Label id="_idLabelCountry10" text="Age"/>
-                                <Input id="_idinputcountry10" required="true"/>
-                                <Label id="_idLabelEmployeeId10" text="Blood Group" required="true"/>
-                                <ComboBox id="_IDGenComboBoxState120">
-                                    <items>
-                                        <core:Item id="_IDGenItemstate1340" key="O+" text="O Positive"/>
-                                        <core:Item id="_IDGenItemstate2350" key="O-" text="O Negative"/>
-                                        <core:Item id="_IDGenItemstate2360" key="B+" text="B Positive"/>
-                                        <core:Item id="_IDGenItemstate2370" key="B-" text="B Negative"/>
-                                        <core:Item id="_IDGenItemstate23701" key="A+" text="A Positivee"/>
-                                        <core:Item id="_IDGenItemstate23702" key="A-" text="A Negative"/>
-                                    </items>
-                                </ComboBox>
-                                <Label id="_idLabelEmployeeRole10" text="Health Issue(if any)"/>
-                                <Input id="_IDGenInput"/>
-                                <CheckBox text="I here by declare that above information is correct">
-                        
-                                </CheckBox>
-                            </form:SimpleForm>
-                        </content>
-                    </IconTabFilter>
-                <!-- </items> -->
-            <!-- </IconTabBar> -->
+                <IconTabBar id="_IDGenIconTabBar">
+                    <items>
+                        <IconTabFilter id="_IDGenIconTabFilter" icon="sap-icon://e-care" text="Health Details">
+                            <content>
+                                <form:SimpleForm id="_IDGenSimpleForm12" backgroundDesign="Solid" editable="true">
+                                    <Label id="_idLabelCountry10" text="Age"/>
+                                    <Input id="_idinputcountry10" required="true"/>
+                                    <Label id="_idLabelEmployeeId10" text="Blood Group" required="true"/>
+                                    <ComboBox id="_IDGenComboBoxState120">
+                                        <items>
+                                            <core:Item id="_IDGenItemstate1340" key="O+" text="O Positive"/>
+                                            <core:Item id="_IDGenItemstate2350" key="O-" text="O Negative"/>
+                                            <core:Item id="_IDGenItemstate2360" key="B+" text="B Positive"/>
+                                            <core:Item id="_IDGenItemstate2370" key="B-" text="B Negative"/>
+                                            <core:Item id="_IDGenItemstate23701" key="A+" text="A Positivee"/>
+                                            <core:Item id="_IDGenItemstate23702" key="A-" text="A Negative"/>
+                                        </items>
+                                    </ComboBox>
+                                    <Label id="_idLabelEmployeeRole10" text="Health Issue(if any)"/>
+                                    <Input id="_IDGenInput"/>
+                                    <CheckBox text="I here by declare that above information is correct">
 
-            <!-- <IconTabBar id="_IDGenIconTabBar1"> -->
-                <!-- <items> -->
-                    <IconTabFilter id="_IDGenIconTabFilter1" icon="sap-icon://currency" text="Income Details">
-                        <content>
-                            <form:SimpleForm id="_IDGenSimpleForm123" backgroundDesign="Solid" editable="true">
-                               <RadioButton id="_IDGenRadioButton" text="Student" selected="true"/>
-                               <RadioButton text="Employee"/>
-                                <Label id="_idLabelCountry100" text="Annual income" visible="false"/>
-                                <Input id="_idinputcountry100" visible="false"/>
-                                <Label id="_idLabelEmployeeRole1000" text="PAN Number" visible="false"/>
-                                <Input id="_IDGenInput12" visible="false"/>
-                                <VBox >
-                                <MessageStrip text="No PAN card mandatory for students"></MessageStrip>
-                                </VBox>
-                            </form:SimpleForm>
-                        </content>
-                    </IconTabFilter>
-                </items>
-            </IconTabBar>
-              </Panel>
+                                    </CheckBox>
+                                </form:SimpleForm>
+                            </content>
+                        </IconTabFilter>
+                        <!-- </items> -->
+                        <!-- </IconTabBar> -->
+
+                        <!-- <IconTabBar id="_IDGenIconTabBar1"> -->
+                        <!-- <items> -->
+                        <IconTabFilter id="_IDGenIconTabFilter1" icon="sap-icon://currency" text="Income Details">
+                            <content>
+                                <form:SimpleForm id="_IDGenSimpleForm123" backgroundDesign="Solid" editable="true">
+                                    <RadioButton id="_IDGenRadioButton" text="Student" selected="true"/>
+                                    <RadioButton text="Employee"/>
+                                    <Label id="_idLabelCountry100" text="Annual income" visible="false"/>
+                                    <Input id="_idinputcountry100" visible="false"/>
+                                    <Label id="_idLabelEmployeeRole1000" text="PAN Number" visible="false"/>
+                                    <Input id="_IDGenInput12" visible="false"/>
+                                    <VBox >
+                                        <MessageStrip text="No PAN card mandatory for students"></MessageStrip>
+                                    </VBox>
+                                </form:SimpleForm>
+                            </content>
+                        </IconTabFilter>
+                    </items>
+                </IconTabBar>
+            </Panel>
         </content>
         <footer>
             <Bar>

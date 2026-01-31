@@ -1,0 +1,113 @@
+<mvc:View controllerName="org.index.it.survey.controller.healthsurvey"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Page id="page1" title="Survey forms">
+        <content>
+            <Panel id="_IDGenPanel11" expandable="true" headerText="Personal Details">
+                <form:SimpleForm id="_IDGenSimpleForm11" backgroundDesign="Solid" editable="true" layout="ResponsiveGridLayout" columnsL="2">
+                    <Label id="_idLabelCountry11" text="{i18n>firstName}"/>
+                    <Input id="_idinputcountry11" required="true"/>
+                    <Label id="_idLabelEmployeeId11" text="{i18n>lastName}" required="true"/>
+                    <Input id="_IDGenEmployeeId11" />
+                    <Label id="_idLabelEmployeeRole11" text="{i18n>aadhaarNumber}"/>
+                    <Input id="_IDGenEmployeeRole11" maxLength="12" />
+                    <Label id="_idLabelEmployeeSalary11" text="{i18n>mobileNumber}"/>
+                    <Input id="_IDGenEmployeeSalary11" />
+                    <Label id="_idLabelstate11" text="{i18n>Gender}"/>
+                    <ComboBox id="_IDGenComboBoxState11">
+                        <items>
+                            <core:Item id="_IDGenItemstate111" key="M" text="Male"/>
+                            <core:Item id="_IDGenItemstate112" key="F" text="Female"/>
+                            <core:Item id="_IDGenItemstate113" key="T" text="Transgender"/>
+                        </items>
+                    </ComboBox>
+                </form:SimpleForm>
+            </Panel>
+
+            <Panel id="_IDGenPanel122" expandable="true" headerText="Address Details">
+                <form:SimpleForm id="_IDGenSimpleForm122" backgroundDesign="Solid" editable="true">
+                    <Label id="_idLabelCountry122" text="House Number"/>
+                    <Input id="_idinputcountry122" required="true"/>
+                    <Label id="_idLabelEmployeeId122" text="Village" required="true"/>
+                    <Input id="_IDGenEmployeeId122" />
+                    <Label id="_idLabelEmployeeRole122" text="District/City"/>
+                    <ComboBox id="_IDGenComboBoxState1222">
+                        <items>
+                            <core:Item id="_IDGenItemstate13422" key="VSKP" text="Visakhapatnam"/>
+                            <core:Item id="_IDGenItemstate23522" key="SKLM" text="Srikakulam"/>
+                            <core:Item id="_IDGenItemstate23622" key="KNGR" text="Karimnagar"/>
+                            <core:Item id="_IDGenItemstate23722" key="SKLM" text="Hyderabad"/>
+                        </items>
+                    </ComboBox>
+                    <Label id="_idLabelstate122" text="State"/>
+                    <ComboBox id="_IDGenComboBoxState122">
+                        <items>
+                            <core:Item id="_IDGenItemstate1322" key="AP" text="Andhra Pradesh"/>
+                            <core:Item id="_IDGenItemstate2322" key="TS" text="Telangana"/>
+                        </items>
+                    </ComboBox>
+                </form:SimpleForm>
+            </Panel>
+
+            <Panel id="_IDGenPanel222" expandable="true" headerText="Other details">
+                <IconTabBar id="_IDGenIconTabBar22">
+                    <items>
+                        <IconTabFilter id="_IDGenIconTabFilter222" icon="sap-icon://e-care" text="Health Details">
+                            <content>
+                                <form:SimpleForm id="_IDGenSimpleForm1222" backgroundDesign="Solid" editable="true">
+                                    <Label id="_idLabelCountry1022" text="Age"/>
+                                    <Input id="_idinputcountry1022" required="true"/>
+                                    <Label id="_idLabelEmployeeId1022" text="Blood Group" required="true"/>
+                                    <ComboBox id="_IDGenComboBoxState12022">
+                                        <items>
+                                            <core:Item id="_IDGenItemstate134022" key="O+" text="O Positive"/>
+                                            <core:Item id="_IDGenItemstate235022" key="O-" text="O Negative"/>
+                                            <core:Item id="_IDGenItemstate236022" key="B+" text="B Positive"/>
+                                            <core:Item id="_IDGenItemstate237022" key="B-" text="B Negative"/>
+                                            <core:Item id="_IDGenItemstate2370122" key="A+" text="A Positivee"/>
+                                            <core:Item id="_IDGenItemstate2370222" key="A-" text="A Negative"/>
+                                        </items>
+                                    </ComboBox>
+                                    <Label id="_idLabelEmployeeRole1022" text="Health Issue(if any)"/>
+                                    <Input id="_IDGenInput22"/>
+                                    <CheckBox text="I here by declare that above information is correct">
+
+                                    </CheckBox>
+                                </form:SimpleForm>
+                            </content>
+                        </IconTabFilter>
+                        <!-- </items> -->
+                        <!-- </IconTabBar> -->
+
+                        <!-- <IconTabBar id="_IDGenIconTabBar1"> -->
+                        <!-- <items> -->
+                        <IconTabFilter id="_IDGenIconTabFilter122" icon="sap-icon://currency" text="Income Details">
+                            <content>
+                                <form:SimpleForm id="_IDGenSimpleForm12322" backgroundDesign="Solid" editable="true">
+                                    <RadioButton id="_IDGenRadioButton22" text="Student" selected="true"/>
+                                    <RadioButton text="Employee"/>
+                                    <Label id="_idLabelCountry10022" text="Annual income" visible="false"/>
+                                    <Input id="_idinputcountry10022" visible="false"/>
+                                    <Label id="_idLabelEmployeeRole100022" text="PAN Number" visible="false"/>
+                                    <Input id="_IDGenInput1222" visible="false"/>
+                                    <VBox >
+                                        <MessageStrip text="No PAN card mandatory for students"></MessageStrip>
+                                    </VBox>
+                                </form:SimpleForm>
+                            </content>
+                        </IconTabFilter>
+                    </items>
+                </IconTabBar>
+            </Panel>
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button id="_IDGenButtonSave22" text="Save" press="onSave" type="Default"/>
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>
