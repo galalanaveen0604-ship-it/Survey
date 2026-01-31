@@ -75,9 +75,23 @@
       "routes": [
         {
           "name": "Routehealthsurvey",
-          "pattern": ":?query:",
+          "pattern": "Routehealthsurvey",
           "target": [
             "Targethealthsurvey"
+          ]
+        },
+         {
+          "name": "Routeaddressdetails",
+          "pattern": "Routeaddressdetails",
+          "target": [
+            "Targetaddressdetails"
+          ]
+        },
+         {
+          "name": "Routepersonaldetails",
+          "pattern": "Routepersonaldetails",
+          "target": [
+            "Targetpersonaldetails"
           ]
         }
       ],
@@ -85,6 +99,14 @@
         "Targethealthsurvey": {
           "id": "healthsurvey",
           "name": "healthsurvey"
+        },
+        "Targetaddressdetails": {
+          "id": "addressdetails",
+          "name": "addressdetails"
+        },
+        "Targetpersonaldetails": {
+          "id": "personaldetails",
+          "name": "personaldetails"
         }
       }
     },
